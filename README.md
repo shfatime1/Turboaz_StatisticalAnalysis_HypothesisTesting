@@ -1,4 +1,7 @@
 # Turbo.az Price Hypothesis Testing
+Original data (Kaggle): The file is not stored in the repo due to its size. 👉 Kaggle — TurboAz Cars Project
+
+Cleaned datasets I prepared (in this repo)
 
 A statistical analysis and hypothesis testing project on **228,236 car listings** scraped from Turbo.az, built to answer two real business questions with rigorous, defensible statistics.
 
